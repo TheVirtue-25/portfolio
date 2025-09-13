@@ -1,0 +1,195 @@
+:root{
+  --color-bg: #ffffff;
+  --color-surface: #f7f8fb;
+  --color-text: #111827;
+  --color-muted: #4b5563;
+  --color-accent: #0b74de;
+  --color-accent-strong: #064b8a;
+  --radius: 10px;
+  --container-max: 1100px;
+  --gap: 1rem;
+  --fw-regular: 400;
+  --fw-bold: 700;
+  --focus-ring: 3px dashed var(--color-accent);
+  --font-stack: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+* {box-sizing: border-box;}
+html,body {height:100%;}
+body{
+  margin:0;
+  font-family: var(--font-stack);
+  font-weight: var(--fw-regular);
+  line-height:1.45;
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.container{
+  width: calc(100% - 2rem);
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 1rem 0;
+}
+.skip-link{
+  position: absolute;
+  left: 0;
+  top: -40px;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 999;
+  transition: top 0.15s ease-in-out;
+}
+.skip-link:focus{
+  top: 1rem;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(11,116,222,0.15);
+}
+.site-header{
+  background: linear-gradient(180deg,var(--color-surface),#fff);
+  border-bottom: 1px solid #e6e9ef;
+}
+.header__inner{
+  display:flex;
+  gap: var(--gap);
+  align-items:center;
+  justify-content:space-between;
+}
+.site-title{
+  font-size:1.25rem;
+  margin:0;
+  font-weight:var(--fw-bold);
+  color: var(--color-text);
+}
+.site-nav .nav__list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  gap:0.5rem;
+  align-items:center;
+}
+.nav__link{
+  display:inline-block;
+  padding:0.5rem 0.65rem;
+  text-decoration:none;
+  color:var(--color-accent-strong);
+  border-radius:6px;
+  font-weight:600;
+}
+.nav__link:focus, .nav__link:hover{
+  background: rgba(11,116,222,0.08);
+  outline: none;
+}
+.nav__link:focus-visible{
+  box-shadow: var(--focus-ring);
+}
+.section{
+  padding: 2rem 0;
+}
+.about__card{
+  display:grid;
+  gap: 1rem;
+  align-items:center;
+  grid-template-columns: 1fr;
+  background: var(--color-surface);
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 4px rgba(16,24,40,0.03);
+}
+.about__media img{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius: calc(var(--radius) - 2px);
+  max-width:360px;
+  margin-inline:auto;
+  object-fit: cover;
+}
+.about__content {padding:0.25rem 0;}
+.about__heading{font-size:1.125rem;margin:0 0 0.5rem 0;}
+.about__bio{margin:0 0 0.75rem 0; color:var(--color-muted);}
+.about__list{margin:0;padding-left:1rem;color:var(--color-muted);}
+.projects__title{font-size:1.125rem;margin-bottom:0.25rem;}
+.projects__intro{color:var(--color-muted);margin-top:0;margin-bottom:1rem;}
+.projects__grid{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:1rem;
+  grid-template-columns: 1fr;
+}
+.project-card{
+  background: #fff;
+  border: 1px solid #eef2f6;
+  border-radius: 10px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  min-height: 240px;
+}
+.project-card__content{
+  padding:0.85rem;
+  display:flex;
+  flex-direction:column;
+  gap:0.5rem;
+  flex:1 1 auto;
+}
+.project-card__title{
+  margin:0;
+  font-size:1rem;
+  color:var(--color-text);
+}
+.project-card__desc{
+  margin:0;
+  color:var(--color-muted);
+  font-size:0.95rem;
+  flex:1 0 auto;
+}
+.project-card__link{
+  text-decoration:none;
+  display:inline-block;
+  border-radius:6px;
+  padding:0.45rem 0.65rem;
+  background:transparent;
+  color:var(--color-accent-strong);
+  font-weight:600;
+  align-self:flex-start;
+}
+.project-card__link:focus-visible{
+  box-shadow: var(--focus-ring);
+}
+.site-footer{
+  margin-top:2rem;
+  padding:1.25rem 0;
+  border-top:1px solid #eef2f6;
+  background:transparent;
+  color:var(--color-muted);
+}
+.footer__inner{display:flex; gap:1rem; justify-content:space-between; align-items:center; flex-wrap:wrap;}
+a:focus-visible{
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+button:focus-visible, input:focus-visible, textarea:focus-visible{
+  box-shadow: var(--focus-ring);
+}
+@media (min-width: 700px){
+  .about__card{
+    grid-template-columns: 360px 1fr;
+  }
+  .projects__grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1000px){
+  .projects__grid{
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .header__inner{padding: 0.5rem 0;}
+  .site-title{font-size:1.5rem;}
+}
+p, li { font-size: 0.98rem; }
+img { max-width:100%; height:auto; }

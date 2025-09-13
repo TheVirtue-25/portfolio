@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adrian De Vera — IT Support Desk</title>
+
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <meta name="description" content="Adrian De Vera — IT Support Desk. About and projects portfolio (HTML + CSS, accessible, responsive)." />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header__inner">
+      <h1 class="site-title">Adrian De Vera</h1>
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container about__inner">
+        <div class="about__card">
+          <div class="about__media">
+            <img src="assets/profile.jpg" alt="Adrian De Vera, smiling, wearing a polo inside an office" width="360" height="360">
+          </div>
+          <div class="about__content">
+            <h2 id="about-heading" class="about__heading">About</h2>
+            <p class="about__bio">
+              I’m an IT Support Desk professional with experience troubleshooting endpoints,
+              supporting users across Windows and Linux environments, and maintaining documentation.
+              I focus on clear communication, accessibility and fast support resolution.
+            </p>
+            <ul class="about__list">
+              <li><strong>Role:</strong> IT Support Desk</li>
+              <li><strong>Skills:</strong> Helpdesk, ticketing, hardware diagnostics</li>
+              <li><strong>Location:</strong> Philippines</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="projects__title">Projects</h2>
+        <p class="projects__intro">A selection of small, accessible, and responsive projects demonstrating front-end and documentation skills.</p>
+
+        <ul class="projects__grid" aria-live="polite">
+          <li class="project-card">
+            <div class="project-card__content">
+              <h3 class="project-card__title">Responsive Landing Page</h3>
+              <p class="project-card__desc">A mobile-first marketing page built with semantic HTML and CSS Grid. Emphasis on accessibility and performance.</p>
+              <a class="project-card__link" href="#" aria-label="View project Responsive Landing Page">View</a>
+            </div>
+          </li>
+
+          <li class="project-card">
+            <div class="project-card__content">
+              <h3 class="project-card__title">IT Documentation Site</h3>
+              <p class="project-card__desc">A small documentation site template for internal procedures, searchable and keyboard-friendly (no JS).</p>
+              <a class="project-card__link" href="#" aria-label="View project IT Documentation Site">View</a>
+            </div>
+          </li>
+
+          <li class="project-card">
+            <div class="project-card__content">
+              <h3 class="project-card__title">Incident Tracking Mockup</h3>
+              <p class="project-card__desc">Prototype ticketing UI focusing on clear state, contrast and keyboard navigation.</p>
+              <a class="project-card__link" href="#" aria-label="View project Incident Tracking Mockup">View</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>Contact: <a href="mailto:adrian@example.com">adrian@example.com</a></p>
+      <p>&copy; <span id="year">2025</span> Adrian De Vera</p>
+    </div>
+  </footer>
+
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</body>
+</html>
